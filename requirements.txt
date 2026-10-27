@@ -4,9 +4,9 @@ cfgv==3.5.0
     # via pre-commit
 colorama==0.4.6 ; sys_platform == 'win32'
     # via pytest
-distlib==0.4.3
+distlib==0.4.4
     # via virtualenv
-filelock==4.1.0
+filelock==4.2.4
     # via
     #   python-discovery
     #   virtualenv
@@ -20,11 +20,11 @@ packaging==26.3
     # via
     #   pytest
     #   virtualenv
-platformdirs==4.13.0
+platformdirs==4.13.6
     # via virtualenv
-pluggy==1.6.0
+pluggy==1.7.0
     # via pytest
-pre-commit==4.6.2
+pre-commit==4.7.0
     # via async-solipsism (pyproject.toml:test)
 pygments==2.21.0
     # via pytest
@@ -33,15 +33,15 @@ pytest==9.1.1
     #   async-solipsism (pyproject.toml:test)
     #   pytest-asyncio
     #   pytest-mock
-pytest-asyncio==1.4.0
+pytest-asyncio==1.4.1
     # via async-solipsism (pyproject.toml:test)
-pytest-mock==3.16.0
+pytest-mock==3.17.0
     # via async-solipsism (pyproject.toml:test)
-python-discovery==1.6.2
+python-discovery==1.6.5
     # via virtualenv
 pyyaml==6.0.3
     # via pre-commit
 typing-extensions==4.16.0 ; python_full_version < '3.13'
     # via pytest-asyncio
-virtualenv==21.14.6
+virtualenv==21.15.0
     # via pre-commit
